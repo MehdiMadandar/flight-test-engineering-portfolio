@@ -1,0 +1,54 @@
+{
+  "title": "Power generation",
+  "source": "synthetic",
+  "elements": [
+    {
+      "title": "generator power kw",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "generator_power_kw",
+          "label": "generator_power_kw"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "oil temperature c",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "oil_temperature_c",
+          "label": "oil_temperature_c"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "engine speed rpm",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "engine_speed_rpm",
+          "label": "engine_speed_rpm"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        0
+      ]
+    }
+  ]
+}
