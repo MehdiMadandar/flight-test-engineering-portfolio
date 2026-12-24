@@ -23,7 +23,7 @@ An independent professional engineering portfolio covering flight and ground tes
 | [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
 | [Propeller dynamic balancing](propeller-dynamic-balancing/) | Synchronous vibration, instrumentation and illustrative analysis | Available |
 | [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
-| [Telemetry & CRM](telemetry/) | Data monitoring and crew coordination | Available |
+| [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, synthetic datasets and crew coordination | Available |
 | Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
 
 ## Available project: Fixed-wing production flight testing
