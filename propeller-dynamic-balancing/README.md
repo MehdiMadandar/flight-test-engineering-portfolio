@@ -49,3 +49,7 @@ Vibration may also originate from aerodynamic asymmetry, blade tracking, drivetr
 ## Safety and scope
 
 Actual propeller balancing requires qualified personnel, approved aircraft and propeller documentation, authorized correction locations and limits, and appropriate ground-run safety controls. No employer procedures, photographs, proprietary configurations, internal limits or actual test data are reproduced here.
+
+## Related case study
+
+- [eVTOL Distributed Propulsion — Dynamic Balancing & Vibration Analysis](eVTOL_Distributed_Propulsion_Balancing.md)
