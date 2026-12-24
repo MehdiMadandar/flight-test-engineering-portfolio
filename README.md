@@ -18,20 +18,22 @@ An independent professional engineering portfolio covering flight and ground tes
 
 | Project | Scope | Status |
 |---|---|---|
-| [Fixed-wing production flight testing](Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
-| [Airship Flight-Mode Transition Verification](Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
-| [Aircraft servicing and ground test readiness](Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
-| Propeller flight and ground testing | Vibration, dynamic stress, instrumentation, and data analysis | Planned |
-| Flight test safety and readiness | Illustrative hazard assessments and readiness review templates | Planned |
+| [Fixed-wing production flight testing](flight-test-principles/Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
+| [Airship Flight-Mode Transition Verification](flight-test-principles/Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
+| [Aircraft servicing and ground test readiness](flight-test-principles/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
+| [Propeller dynamic balancing](propeller-dynamic-balancing/) | Synchronous vibration, instrumentation and illustrative analysis | Available |
+| [Flight test safety](flight-safety/) | Safety workshop, hazard assessment and readiness | Available |
+| [Flight test principles](flight-test-principles/) | Engineering methodology and illustrative test plans | Available |
+| [Telemetry & CRM](telemetry/) | Data monitoring and crew coordination | Available |
 | Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
 
 ## Available project: Fixed-wing production flight testing
 
-[Read the fixed-wing test plan](Fixed_Wing_Production_Flight_Test_Plan.md). This independent fictional desktop case study covers configuration traceability, systems verification, readiness, data quality and discrepancy management.
+[Read the fixed-wing test plan](flight-test-principles/Fixed_Wing_Production_Flight_Test_Plan.md). This independent fictional desktop case study covers configuration traceability, systems verification, readiness, data quality and discrepancy management.
 
 ## Available project: Airship flight-mode transition verification
 
-[Read the complete test plan](Airship_Test_Plan_Portfolio.md).
+[Read the complete test plan](flight-test-principles/Airship_Test_Plan_Portfolio.md).
 
 The plan covers valid mode engagement, rejected requests, simulated sensor-invalidity response, and return to the initial mode. It demonstrates requirements traceability, measurable acceptance criteria, configuration control, data integrity, discrepancy management, and simulation safety considerations.
 

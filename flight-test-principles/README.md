@@ -26,3 +26,9 @@ Debrief, validate data, document anomalies, assess results against requirements 
 - 14 CFR Parts 23 and 35, as applicable.
 
 Consult current official revisions and applicable certification requirements. This original overview contains no internal test cards, company-specific limits, proprietary datasets or employer documents. It is not authorization to conduct flight testing.
+
+## Illustrative portfolio case studies
+
+- [Aircraft Servicing and Ground Test Readiness](Aircraft_Servicing_and_Ground_Test_Readiness.md)
+- [Airship Test Plan Portfolio](Airship_Test_Plan_Portfolio.md)
+- [Fixed Wing Production Flight Test Plan](Fixed_Wing_Production_Flight_Test_Plan.md)
