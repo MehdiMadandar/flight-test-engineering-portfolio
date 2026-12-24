@@ -8,6 +8,7 @@ An independent professional engineering portfolio covering flight and ground tes
 
 - Flight and ground test planning, test cards, and requirements traceability
 - Aircraft systems integration and verification
+- Aircraft servicing coordination and ground test readiness
 - Flight test readiness, hazard assessment, and safety methodology
 - Instrumentation, telemetry, and data acquisition
 - Propeller vibration, dynamic stress, and fatigue evaluation
@@ -19,6 +20,7 @@ An independent professional engineering portfolio covering flight and ground tes
 |---|---|---|
 | [Fixed-wing production flight testing](Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
 | [Airship Flight-Mode Transition Verification](Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
+| [Aircraft servicing and ground test readiness](Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
 | Propeller flight and ground testing | Vibration, dynamic stress, instrumentation, and data analysis | Planned |
 | Flight test safety and readiness | Illustrative hazard assessments and readiness review templates | Planned |
 | Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
