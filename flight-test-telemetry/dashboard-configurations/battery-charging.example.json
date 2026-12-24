@@ -1,0 +1,54 @@
+{
+  "title": "Battery charging",
+  "source": "synthetic",
+  "elements": [
+    {
+      "title": "battery voltage v",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "battery_voltage_v",
+          "label": "battery_voltage_v"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "charge current a",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "charge_current_a",
+          "label": "charge_current_a"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "state of charge pct",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "state_of_charge_pct",
+          "label": "state_of_charge_pct"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        0
+      ]
+    }
+  ]
+}
