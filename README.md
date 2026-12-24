@@ -17,11 +17,15 @@ An independent professional engineering portfolio covering flight and ground tes
 
 | Project | Scope | Status |
 |---|---|---|
-| Fixed-wing aircraft testing | Aircraft systems verification and illustrative test cards | Planned |
+| [Fixed-wing production flight testing](Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
 | [Airship Flight-Mode Transition Verification](Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
 | Propeller flight and ground testing | Vibration, dynamic stress, instrumentation, and data analysis | Planned |
 | Flight test safety and readiness | Illustrative hazard assessments and readiness review templates | Planned |
 | Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
+
+## Available project: Fixed-wing production flight testing
+
+[Read the fixed-wing test plan](Fixed_Wing_Production_Flight_Test_Plan.md). This independent fictional desktop case study covers configuration traceability, systems verification, readiness, data quality and discrepancy management.
 
 ## Available project: Airship flight-mode transition verification
 
