@@ -1,15 +1,15 @@
-# Flight Test Safety Workshop
+# Flight Test Safety & Risk Management
 
 An independent educational framework for discussing safety in experimental, developmental and certification flight testing across aircraft platforms. This is not an approved operational procedure or a reproduction of employer training material.
 
-## Workshop objectives
+## Safety engineering objectives
 
 - Recognize hazards and uncertainty throughout the test lifecycle.
 - Discuss risk controls, residual risk and appropriate approval authority.
 - Promote effective crew coordination and a reporting culture.
 - Connect safety decisions to documented engineering evidence.
 
-## Workshop agenda
+## Safety and risk management framework
 
 | Module | Discussion focus |
 | --- | --- |
@@ -33,11 +33,11 @@ flowchart TD
  G --> B
 ```
 
-## Illustrative workshop exercise
+## Illustrative safety case study
 
 Consider a hypothetical aircraft test in which an instrumentation channel becomes unreliable. Discuss how the team would recognize the loss of evidence, communicate uncertainty, consult approved test criteria, document the discrepancy and determine whether further review is required. No aircraft-specific thresholds or operational instructions are implied.
 
-## Generic hazard discussion worksheet
+## Generic hazard assessment worksheet
 
 | Field | Purpose |
 | --- | --- |
