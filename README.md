@@ -1,26 +1,36 @@
-# Airship Flight Test Engineering Portfolio
+# Flight Test Engineering Portfolio
 
 **Mehdi Madandar | Flight Test & Aircraft Systems Engineering**
 
-An independent portfolio example demonstrating structured test planning for a fictional airship simulation.
+An independent professional engineering portfolio covering flight and ground test methodology across fixed-wing aircraft, experimental airships, and propeller systems, with a focus on experimental, developmental, production, and certification test engineering.
 
-## Test plan
+## Technical focus
 
-[Read the Airship Flight-Mode Transition Verification Test Plan](Airship_Test_Plan_Portfolio.md)
+- Flight and ground test planning, test cards, and requirements traceability
+- Aircraft systems integration and verification
+- Flight test readiness, hazard assessment, and safety methodology
+- Instrumentation, telemetry, and data acquisition
+- Propeller vibration, dynamic stress, and fatigue evaluation
+- Engineering data analysis, discrepancy management, and technical reporting
 
-The plan includes four test cards covering valid mode engagement, rejected requests, simulated sensor-invalidity response, and return to the initial mode. It demonstrates requirements traceability, measurable acceptance criteria, configuration control, data integrity, discrepancy management, and simulation safety considerations.
+## Portfolio projects
 
-## Scope and status
+| Project | Scope | Status |
+|---|---|---|
+| Fixed-wing aircraft testing | Aircraft systems verification and illustrative test cards | Planned |
+| [Airship Flight-Mode Transition Verification](Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
+| Propeller flight and ground testing | Vibration, dynamic stress, instrumentation, and data analysis | Planned |
+| Flight test safety and readiness | Illustrative hazard assessments and readiness review templates | Planned |
+| Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
 
-- Fictional desktop simulation; no aircraft or physical actuator operation.
-- Illustrative requirements and limits, not aircraft operating limits.
-- **Not run:** no test results, certification findings, or real-world achievements are claimed.
-- Independently prepared educational sample, not an employer document or an approved flight procedure.
+## Available project: Airship flight-mode transition verification
 
-## Contents
+[Read the complete test plan](Airship_Test_Plan_Portfolio.md).
 
-| File | Purpose |
-|---|---|
-| [Airship_Test_Plan_Portfolio.md](Airship_Test_Plan_Portfolio.md) | Complete plan, requirements, test cards, and reporting framework |
+The plan covers valid mode engagement, rejected requests, simulated sensor-invalidity response, and return to the initial mode. It demonstrates requirements traceability, measurable acceptance criteria, configuration control, data integrity, discrepancy management, and simulation safety considerations.
 
-This repository is intended to demonstrate engineering documentation and review methodology. It does not include an executable simulation or proprietary company test records.
+## Scope and professional integrity
+
+All published examples are independently prepared educational materials. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
+
+Future examples will use public or synthetic information, not proprietary employer records. Materials are not approved flight procedures or substitutes for authorized engineering and safety reviews. No employer endorsement is implied.
