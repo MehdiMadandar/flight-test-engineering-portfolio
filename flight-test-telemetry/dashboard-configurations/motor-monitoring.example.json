@@ -1,0 +1,54 @@
+{
+  "title": "Electric propulsion",
+  "source": "synthetic",
+  "elements": [
+    {
+      "title": "speed command rpm",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "speed_command_rpm",
+          "label": "speed_command_rpm"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "speed measured rpm",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "speed_measured_rpm",
+          "label": "speed_measured_rpm"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "motor temperature c",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "motor_temperature_c",
+          "label": "motor_temperature_c"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        0
+      ]
+    }
+  ]
+}
