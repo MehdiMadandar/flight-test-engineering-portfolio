@@ -2,7 +2,7 @@
 
 **Mehdi Madandar | Flight Test & Aircraft Systems Engineering**
 
-An independent professional engineering portfolio covering flight and ground test methodology across fixed-wing aircraft, experimental airships, and propeller systems, with a focus on experimental, developmental, production, and certification test engineering.
+An independent professional engineering portfolio covering flight and ground test methodology across fixed-wing aircraft, experimental airships, electric aircraft and distributed propulsion systems, with a focus on experimental, developmental, production, and certification test engineering.
 
 ## Technical focus
 
@@ -12,6 +12,7 @@ An independent professional engineering portfolio covering flight and ground tes
 - Flight test readiness, hazard assessment, and safety methodology
 - Instrumentation, telemetry, and data acquisition
 - Propeller vibration, dynamic stress, and fatigue evaluation
+- Electric and powered-lift platform architecture, public-data benchmarking and evidence traceability
 - Engineering data analysis, discrepancy management, and technical reporting
 
 ## Portfolio projects
@@ -24,7 +25,8 @@ An independent professional engineering portfolio covering flight and ground tes
 | [Propeller dynamic balancing](propeller-dynamic-balancing/) | Synchronous vibration, instrumentation and illustrative analysis | Available |
 | [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
 | [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, synthetic datasets and crew coordination | Available |
-| Flight test data analysis | Synthetic datasets and reproducible engineering analysis | Planned |
+| [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) | Publicly documented BETA, Joby, Archer and Wisk architectures and test milestones; source and data registers | Available — public references |
+| [Public propeller data analysis](propeller-dynamic-balancing/public-propeller-data/) | Selected published wind-tunnel measurements, coefficient/efficiency calculation and rotational-order analysis | Available — external research data; independent analysis |
 
 ## Available project: Fixed-wing production flight testing
 
@@ -40,4 +42,4 @@ The plan covers valid mode engagement, rejected requests, simulated sensor-inval
 
 All published examples are independently prepared educational materials. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
 
-Future examples will use public or synthetic information, not proprietary employer records. Materials are not approved flight procedures or substitutes for authorized engineering and safety reviews. No employer endorsement is implied.
+The AAM section uses public design information, documented third-party test evidence and a selected public laboratory dataset, explicitly separate from original synthetic examples. These are third-party observations, not tests conducted by the portfolio owner. No confidential employer records are included. Materials are not approved flight procedures or substitutes for authorized engineering and safety reviews. No employer endorsement is implied.

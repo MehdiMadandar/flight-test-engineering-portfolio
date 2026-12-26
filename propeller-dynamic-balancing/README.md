@@ -53,3 +53,8 @@ Actual propeller balancing requires qualified personnel, approved aircraft and p
 ## Related case study
 
 - [eVTOL Distributed Propulsion — Dynamic Balancing & Vibration Analysis](eVTOL_Distributed_Propulsion_Balancing.md)
+
+## Public research data
+
+- [Public propeller performance & order analysis](public-propeller-data/) — selected real UIUC wind-tunnel measurements and independent reproducible calculations.
+- [AAM public aircraft configurations](../advanced-air-mobility/) — sourced propulsor counts (not an as-built layout or authorization).

@@ -1,6 +1,6 @@
 # Flight Test Telemetry & Real-Time Data Monitoring
 
-Independent educational demonstration of telemetry visualization for aircraft ground and flight testing. All signal names and data are fictional examples; no operational aircraft configuration, internal network information or actual flight records are included.
+Independent educational demonstration of telemetry visualization for aircraft ground and flight testing. The example dashboards, signal names and local demo dataset are fictional. The separate public AAM reference page identifies external research datasets and published experimental facts; no proprietary aircraft configuration, private network information or OEM raw flight records are included.
 
 ![Synthetic motor speed preview](dashboard-previews/motor-speed.svg)
 
@@ -22,3 +22,5 @@ The JSON examples illustrate display configuration, not a complete telemetry acq
 
 - [Telemetry methodology and Crew Resource Management (CRM)](Telemetry_and_CRM.md)
 - [Aircraft systems telemetry demonstration](Aircraft_Systems_Telemetry_Demonstration.md)
+- [Public AAM telemetry and acoustic data references](Public_AAM_Data_References.md) — actual NASA research archives and independent analysis plan.
+- [AAM platform and published evidence baseline](../advanced-air-mobility/)

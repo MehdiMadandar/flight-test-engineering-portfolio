@@ -32,3 +32,7 @@ Consult current official revisions and applicable certification requirements. Th
 - [Aircraft Servicing and Ground Test Readiness](Aircraft_Servicing_and_Ground_Test_Readiness.md)
 - [Airship Test Plan Portfolio](Airship_Test_Plan_Portfolio.md)
 - [Fixed Wing Production Flight Test Plan](Fixed_Wing_Production_Flight_Test_Plan.md)
+
+## Electric and powered-lift context
+
+See the [Powered-Lift Flight Test Evidence Baseline](Powered_Lift_Test_Evidence_Baseline.md) for an independent evidence-coverage matrix linked to the published Joby and Archer certification criteria and [public AAM architectures](../advanced-air-mobility/). The model-specific requirements and approval status must not be assumed to transfer between programs.

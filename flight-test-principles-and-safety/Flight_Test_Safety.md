@@ -50,7 +50,8 @@ Consider a hypothetical aircraft test in which an instrumentation channel become
 
 ## Related portfolio material
 
-- [Flight Test Telemetry & Crew Resource Management](../telemetry/README.md)
+- [Flight Test Telemetry & Crew Resource Management](../flight-test-telemetry/Telemetry_and_CRM.md)
+- [Powered-lift evidence coverage and review controls](Powered_Lift_Test_Evidence_Baseline.md)
 
 ## Scope and limitations
 

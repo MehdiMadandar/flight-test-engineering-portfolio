@@ -8,3 +8,6 @@ Integrated portfolio section covering flight and ground test methodology, safety
 - [Fixed Wing Production Flight Test Plan](Fixed_Wing_Production_Flight_Test_Plan.md)
 - [Flight Test Principles](Flight_Test_Principles.md)
 - [Flight Test Safety](Flight_Test_Safety.md)
+
+- [Powered-Lift Flight Test Evidence Baseline](Powered_Lift_Test_Evidence_Baseline.md) — independent verification coverage and references to public model-specific airworthiness criteria.
+- [Advanced Air Mobility public platform baseline](../advanced-air-mobility/)

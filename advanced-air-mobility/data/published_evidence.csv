@@ -1,0 +1,14 @@
+evidence_id,platform,event_or_report_date,metric,value,qualifier,unit,evidence_class,context,source_ids
+E01,BETA A250,2026-10-20,distance,34,reported,nmi,company-reported observed flight,first flight under market-survey authorization,B3;B4
+E02,BETA A250,2026-10-20,duration,20,reported,min,company-reported observed flight,same event as E01,B3
+E03,Joby preproduction prototype,2022-06,microphone_channels,58,reported,count,research publication,acoustic flight-test campaign,N1
+E04,Joby preproduction prototype,2022-06,test_points,100,greater than,count,research publication,acoustic flight-test campaign,N1
+E05,Joby preproduction prototype,2022-06,distinct_conditions,31,reported,count,research publication,acoustic flight-test campaign,N1
+E06,Joby preproduction prototype,2022-05-10,acoustic_level,45.2,reported,dBA,company-reported acoustic analysis,processed equivalent at 500 m reference altitude and 100 kt airspeed,J5
+E07,Joby preproduction prototype,2022-05-10,acoustic_reference_altitude,500,reported,m,company-reported acoustic analysis,associated with E06,J5
+E08,Joby preproduction prototype,2022-05-10,acoustic_reference_airspeed,100,reported,kt,company-reported acoustic analysis,associated with E06,J5
+E09,Archer Midnight,2024-06-08,transition_flight_speed,100,greater than,mph,company-reported observed flight,not declared aircraft speed limit,A2
+E10,Moog S-250 research vehicle,2026-06-11,hover_height,60,reported,ft,research publication,out-of-ground-effect research hover,N3
+E11,Moog S-250 research vehicle,2026-06-11,microphones,19,reported,count,research publication,ground acoustic array,N3
+E12,Moog S-250 research vehicle,2026-06-11,flight_duration,12,reported,min,research publication,single flight from which steady intervals were selected,N3
+E13,Moog S-250 research vehicle,2026-06-11,vehicle_headings,4,reported,count,research publication,headings used to collect acoustic data,N3

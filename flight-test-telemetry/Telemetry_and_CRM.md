@@ -54,3 +54,7 @@ Effective CRM combines shared situational awareness, workload management, cross-
 Relevant engineering competencies include flight test coordination, telemetry interpretation, systems integration, data quality assessment, technical communication and safety-oriented teamwork.
 
 This newly written overview contains no employer training slides, actual flight data, facility layouts, program-specific limits or internal procedures. It does not claim authorship of third-party training material, employer endorsement, or approval for operational use. Actual flight testing requires qualified personnel and program-approved documentation.
+
+## AAM research context
+
+The [public telemetry and acoustic references](Public_AAM_Data_References.md) document NASA research and describe evidence quality checks. Wisk's published autonomous-with-human-oversight aircraft concept motivates separate review of aircraft, supervision and communication observations; the generic flight-crew role table above does not describe Wisk's implementation or approved operating model.

@@ -52,3 +52,7 @@ Independent assembly tracking, synchronized acquisition, overlapping rotational 
 ## Scope
 
 This independently authored example is not an approved test or maintenance procedure. No employer records, hardware geometry, correction locations, proprietary speed schedules or actual data are included. Real testing and balancing require authorized procedures, qualified personnel and program-specific safety controls.
+
+## Relationship to public AAM architectures
+
+The [public AAM baseline](../advanced-air-mobility/) identifies five propellers on BETA A250, six on Joby, and twelve on Archer Midnight and Wisk Gen 6. These are distinct real designs, not the fictional P1–P6 example. Retain the six-position limit in this worksheet: the twelve-propeller designs are discussed as public architecture facts only, without mapping simulated assemblies, measurements or values to OEM positions. For published experimental methodology, see [public propeller performance and order analysis](public-propeller-data/).
