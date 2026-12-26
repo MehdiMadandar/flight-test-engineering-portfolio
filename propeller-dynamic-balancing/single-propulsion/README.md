@@ -4,6 +4,12 @@
 
 An independent documentation example for a single engine–propeller or motor–propeller assembly. It reflects the author's reported professional experience with dynamic balancing on single-engine aircraft; it is not a flight or maintenance procedure and contains no aircraft-specific data.
 
+## Reference photograph — actual Hartzell installation
+
+![Van's RV-4 single-engine aircraft equipped with a two-blade Hartzell propeller](hartzell-rv4-reference.jpg)
+
+*Van's RV-4 (D-ERVX), photographed on 31 May 2009. Source identifies the installed propeller as Hartzell; the exact propeller model designation is not established from the photograph. Photograph by Oxfordian Kissuth, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sportflugzeug_RV-4.jpg), released into the public domain. Reference photograph only; not a photograph of the author's testing or a claim of employer endorsement.*
+
 ## Engineering focus
 
 - Review the rotating assembly configuration, vibration instrumentation and phase reference.
