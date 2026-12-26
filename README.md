@@ -22,7 +22,7 @@ An independent professional engineering portfolio covering flight and ground tes
 | [Fixed-wing production flight testing](flight-test-principles-and-safety/Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
 | [Airship Flight-Mode Transition Verification](flight-test-principles-and-safety/Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
 | [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
-| [Propeller dynamic balancing](propeller-dynamic-balancing/) | Synchronous vibration, instrumentation and illustrative analysis | Available |
+| [Propeller dynamic balancing](propeller-dynamic-balancing/) | [Single propulsion](propeller-dynamic-balancing/single-propulsion/) and [multi-propulsion (2–12 units)](propeller-dynamic-balancing/multi-propulsion/); synchronous vibration, phase and evidence tracking | Available — independent examples |
 | [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
 | [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, synthetic datasets and crew coordination | Available |
 | [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) | Publicly documented BETA, Joby, Archer and Wisk architectures and test milestones; source and data registers | Available — public references |
@@ -41,5 +41,7 @@ The plan covers valid mode engagement, rejected requests, simulated sensor-inval
 ## Scope and professional integrity
 
 All published examples are independently prepared educational materials. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
+
+The author's professional background includes propeller dynamic balancing on single-engine aircraft and on the multi-propulsion Pathfinder 1 airship (author-reported experience). The balancing worksheets are independent, generic examples; they contain no program measurements or claims of a particular balance outcome.
 
 The AAM section uses public design information, documented third-party test evidence and a selected public laboratory dataset, explicitly separate from original synthetic examples. These are third-party observations, not tests conducted by the portfolio owner. No confidential employer records are included. Materials are not approved flight procedures or substitutes for authorized engineering and safety reviews. No employer endorsement is implied.

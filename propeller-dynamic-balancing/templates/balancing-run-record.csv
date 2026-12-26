@@ -1,0 +1,1 @@
+record_id,assembly_id,configuration_ref,run_id,timestamp_with_timezone,measurement_role,speed_point_id,measured_rpm,velocity_1rev_ips,amplitude_convention,phase_deg,phase_reference,sensor_ref,instrument_calibration_ref,repeat_or_quality_flag,authorized_correction_record_ref,notes

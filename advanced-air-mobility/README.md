@@ -15,7 +15,7 @@ This section connects public aircraft configurations and published testing miles
 | Archer Midnight (M001) | 6 tilting forward + 6 vertical-lift propellers; 12 total [A1, A2] | Pilot + 4 passengers | Split propulsion modes, transition evidence, coupled vibration and electrical integration |
 | Wisk Gen 6 | 6 forward tilting + 6 aft fixed-lift propellers; 12 total [W1, W2] | 4 passengers; intended autonomous operation with human oversight | Autonomous system behavior, ground-supervision interfaces, time correlation and availability of evidence |
 
-These are disclosed design characteristics, not an as-built configuration record for any aircraft. Count refers to propellers/propulsion positions, not independent electrical windings, motor redundancy or inverter counts. The six-position synthetic balancing worksheet elsewhere in this repository is deliberately limited in scope; it is not a model of any 12-propeller aircraft.
+These are disclosed design characteristics, not an as-built configuration record for any aircraft. Count refers to propellers/propulsion positions, not independent electrical windings, motor redundancy or inverter counts. The six-position synthetic balancing worksheet is deliberately limited in scope. A separate generic [multi-propulsion framework](../propeller-dynamic-balancing/multi-propulsion/) supports 2–12 assemblies, without modeling any OEM configuration.
 
 ## Design-reference metrics (not operating limits)
 
@@ -50,7 +50,8 @@ Dates are milestones or publication dates as stated, not a claim that these are 
 - [Source register](Sources.md) — manufacturers, filings, FAA, NASA and university research; includes evidence classifications and limitations.
 - [Powered-lift flight-test evidence baseline](../flight-test-principles-and-safety/Powered_Lift_Test_Evidence_Baseline.md) — example coverage/traceability framework.
 - [Public telemetry and acoustic data references](../flight-test-telemetry/Public_AAM_Data_References.md) — real published data access and analysis planning.
-- [Distributed propulsion vibration and balancing](../propeller-dynamic-balancing/eVTOL_Distributed_Propulsion_Balancing.md) — the existing independent six-position synthetic example.
+- [Distributed propulsion vibration and balancing](../propeller-dynamic-balancing/eVTOL_Distributed_Propulsion_Balancing.md) — the independent six-position synthetic example.
+- [Multi-propulsion dynamic balancing (2–12 units)](../propeller-dynamic-balancing/multi-propulsion/) — generic evidence-register framework, not a model of a particular OEM aircraft.
 - [Public wind-tunnel propeller analysis](../propeller-dynamic-balancing/public-propeller-data/README.md) — a small aerospace laboratory dataset excerpt and reproducible calculation.
 
 ## Baseline governance

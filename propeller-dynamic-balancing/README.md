@@ -2,6 +2,17 @@
 
 Independent educational portfolio material covering general aviation and experimental aircraft propulsion systems. Not an approved maintenance or test procedure.
 
+## Professional experience and portfolio options
+
+The author has performed dynamic balancing on single-engine aircraft and on the Pathfinder 1 experimental airship (author-reported professional experience). LTA Research publicly describes Pathfinder 1 as a hybrid-electric rigid airship powered by twelve electric motors; it is not an eVTOL ([LTA Research FAQ](https://www.ltaresearch.com/faq)). The independent materials below demonstrate transferable engineering documentation, not actual program procedures, results or as-built layouts.
+
+| Option | Scope | Portfolio materials |
+| --- | --- | --- |
+| **1 — [Single-propulsion dynamic balancing](single-propulsion/)** | One engine/motor–propeller assembly | Configuration record, run history, RPM/IPS/phase, correction traceability and verification |
+| **2 — [Multi-propulsion dynamic balancing (2–12 units)](multi-propulsion/)** | Multiple propulsors, including a twelve-unit airship-scale example | Independent assembly register, repeated measurements, speed-point tracking, cross-coupling considerations and system-level evidence review |
+
+Both options use a [generic evidence templates](templates/) derived from common documentation concepts: configuration identification, time, repeated runs, multiple speed points, vibration amplitude and phase, correction references, documented total mass and distribution references, and notes. The worksheet does not reproduce the underlying program documents or their operating points.
+
 ## Engineering objectives
 
 - Characterize synchronous rotational vibration and distinguish imbalance from other vibration sources.
@@ -50,9 +61,9 @@ Vibration may also originate from aerodynamic asymmetry, blade tracking, drivetr
 
 Actual propeller balancing requires qualified personnel, approved aircraft and propeller documentation, authorized correction locations and limits, and appropriate ground-run safety controls. No employer procedures, photographs, proprietary configurations, internal limits or actual test data are reproduced here.
 
-## Related case study
+## Related case study — six-unit eVTOL illustration
 
-- [eVTOL Distributed Propulsion — Dynamic Balancing & Vibration Analysis](eVTOL_Distributed_Propulsion_Balancing.md)
+- [eVTOL Distributed Propulsion — Dynamic Balancing & Vibration Analysis](eVTOL_Distributed_Propulsion_Balancing.md) — the existing six-unit synthetic illustration complements the separate 2–12-unit framework.
 
 ## Public research data
 
