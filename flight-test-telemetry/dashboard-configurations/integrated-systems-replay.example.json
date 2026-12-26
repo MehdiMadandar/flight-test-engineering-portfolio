@@ -1,0 +1,260 @@
+{
+  "title": "Integrated aircraft systems replay",
+  "source": "synthetic",
+  "dataset": "../synthetic-data/integrated-systems-replay.csv",
+  "time_channel": "elapsed_s",
+  "elements": [
+    {
+      "title": "Propulsion speed (rpm)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "motor_cmd_rpm",
+          "label": "motor_cmd_rpm"
+        },
+        {
+          "io_channel": "motor_actual_rpm",
+          "label": "motor_actual_rpm"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "Torque (N·m)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "motor_torque_nm",
+          "label": "motor_torque_nm"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Motor and controller temperature (°C)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "motor_temp_c",
+          "label": "motor_temp_c"
+        },
+        {
+          "io_channel": "controller_temp_c",
+          "label": "controller_temp_c"
+        }
+      ],
+      "rows": [
+        0
+      ],
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "Cell voltage range (V)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "cell_min_v",
+          "label": "cell_min_v"
+        },
+        {
+          "io_channel": "cell_max_v",
+          "label": "cell_max_v"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "Battery state of charge (%)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "battery_soc_pct",
+          "label": "battery_soc_pct"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Battery current (A)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "battery_current_a",
+          "label": "battery_current_a"
+        }
+      ],
+      "rows": [
+        1
+      ],
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "Charger voltage (V)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "charger_voltage_v",
+          "label": "charger_voltage_v"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "Charger current (A)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "charger_current_a",
+          "label": "charger_current_a"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Generator speed (rpm)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "generator_speed_rpm",
+          "label": "generator_speed_rpm"
+        }
+      ],
+      "rows": [
+        2
+      ],
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "Generator power (kW)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "generator_power_kw",
+          "label": "generator_power_kw"
+        }
+      ],
+      "rows": [
+        3
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "Generator bus voltage (V)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "generator_bus_v",
+          "label": "generator_bus_v"
+        }
+      ],
+      "rows": [
+        3
+      ],
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Oil temperature (°C)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "oil_temp_c",
+          "label": "oil_temp_c"
+        }
+      ],
+      "rows": [
+        3
+      ],
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "Oil pressure (kPa)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "oil_pressure_kpa",
+          "label": "oil_pressure_kpa"
+        }
+      ],
+      "rows": [
+        4
+      ],
+      "columns": [
+        0
+      ]
+    },
+    {
+      "title": "Fuel flow (L/h)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "fuel_flow_lph",
+          "label": "fuel_flow_lph"
+        }
+      ],
+      "rows": [
+        4
+      ],
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Motor sample validity (0/1)",
+      "type": "line-chart",
+      "traces": [
+        {
+          "io_channel": "motor_data_valid",
+          "label": "motor_data_valid"
+        }
+      ],
+      "rows": [
+        4
+      ],
+      "columns": [
+        2
+      ]
+    }
+  ]
+}

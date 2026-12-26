@@ -1,0 +1,9 @@
+elapsed_s,event_type,description
+0,REPLAY_START,Start fictional telemetry replay
+20,COMMAND_CHANGE,Illustrative change in speed demand
+50,COMMAND_CHANGE,Second illustrative speed demand change
+66,SAMPLE_GAP_START,Motor measurements deliberately unavailable
+72,SAMPLE_GAP_END,Motor measurements available again
+84,COMMAND_CHANGE,Lower illustrative speed demand
+104,COMMAND_CHANGE,Return to initial synthetic demand
+120,REPLAY_END,End of example

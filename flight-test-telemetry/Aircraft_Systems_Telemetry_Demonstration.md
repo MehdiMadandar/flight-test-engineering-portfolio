@@ -54,3 +54,7 @@ Define measurement objectives and units; verify acquisition quality; display syn
 ## Dashboard and post-test analysis
 
 Use a command/response line chart, separate thermal and energy trend panels, a data-quality indicator and an event log. Calculate tracking residual as command minus response; distinguish missing data from zero; review time alignment before interpreting apparent lag. These values are invented for illustration and do not represent operating limits or measured performance.
+
+## Extended example
+
+[Integrated aircraft systems telemetry replay](Integrated_Aircraft_Systems_Telemetry_Replay.md) provides a larger fictional time-series dataset with an event log, trend preview, abstract dashboard configuration and reproducible descriptive quality checks.

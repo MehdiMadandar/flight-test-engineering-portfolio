@@ -24,7 +24,7 @@ An independent professional engineering portfolio covering flight and ground tes
 | [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
 | [Propeller dynamic balancing](propeller-dynamic-balancing/) | [Single propulsion](propeller-dynamic-balancing/single-propulsion/) and [multi-propulsion (2–12 units)](propeller-dynamic-balancing/multi-propulsion/); synchronous vibration, phase and evidence tracking | Available — independent examples |
 | [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
-| [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, synthetic datasets and crew coordination | Available |
+| [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, [integrated systems replay](flight-test-telemetry/Integrated_Aircraft_Systems_Telemetry_Replay.md), synthetic datasets and crew coordination | Available |
 | [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) | Publicly documented BETA, Joby, Archer and Wisk architectures and test milestones; source and data registers | Available — public references |
 | [Public propeller data analysis](propeller-dynamic-balancing/public-propeller-data/) | Selected published wind-tunnel measurements, coefficient/efficiency calculation and rotational-order analysis | Available — external research data; independent analysis |
 

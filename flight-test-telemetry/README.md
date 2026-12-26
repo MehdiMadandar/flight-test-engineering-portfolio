@@ -12,6 +12,10 @@ Independent educational demonstration of telemetry visualization for aircraft gr
 
 [Sample synthetic CSV](synthetic-data/demo.csv)
 
+## Integrated aircraft systems telemetry replay
+
+[Explore the extended synthetic replay](Integrated_Aircraft_Systems_Telemetry_Replay.md) — 61 synchronized samples, event log, generic dashboard configuration, four-panel preview, data dictionary and Python quality check. Demonstrates propulsion speed and torque, battery/charger trends, generator/engine parameters, thermal behavior and missing-sample handling.
+
 ## Engineering workflow
 
 Define test objectives and measurement requirements; select channels and units; verify acquisition, time synchronization and data quality; monitor commanded versus measured response, thermal trends and electrical performance; document anomalies and correlate with test events during post-test review.
