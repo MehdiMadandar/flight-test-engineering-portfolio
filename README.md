@@ -24,6 +24,7 @@ An independent professional engineering portfolio covering flight and ground tes
 | [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
 | [Propeller dynamic balancing](propeller-dynamic-balancing/) | [Single propulsion](propeller-dynamic-balancing/single-propulsion/) and [multi-propulsion (2–12 units)](propeller-dynamic-balancing/multi-propulsion/); synchronous vibration, phase and evidence tracking | Available — independent examples |
 | [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
+| [Flight Test Experience & Video Portfolio](flight-test-principles-and-safety/flight-test-video-portfolio/) | Four selected personal-channel links and a separate 17-episode official Airbus educational reference index | Available — public video links |
 | [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, [integrated systems replay](flight-test-telemetry/Integrated_Aircraft_Systems_Telemetry_Replay.md), synthetic datasets and crew coordination | Available |
 | [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) | Publicly documented BETA, Joby, Archer and Wisk architectures and test milestones; source and data registers | Available — public references |
 | [Public propeller data analysis](propeller-dynamic-balancing/public-propeller-data/) | Selected published wind-tunnel measurements, coefficient/efficiency calculation and rotational-order analysis | Available — external research data; independent analysis |
@@ -40,7 +41,7 @@ The plan covers valid mode engagement, rejected requests, simulated sensor-inval
 
 ## Scope and professional integrity
 
-All published examples are independently prepared educational materials. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
+The original technical examples are independently prepared educational materials. The video portfolio separately identifies personal-channel links and third-party official Airbus educational references; these are neither executed test-plan evidence nor claims of authorship of manufacturer content. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
 
 The author's professional background includes propeller dynamic balancing on single-engine aircraft and on the multi-propulsion Pathfinder 1 airship (author-reported experience). The balancing worksheets are independent, generic examples; they contain no program measurements or claims of a particular balance outcome.
 

@@ -11,3 +11,5 @@ Integrated portfolio section covering flight and ground test methodology, safety
 
 - [Powered-Lift Flight Test Evidence Baseline](Powered_Lift_Test_Evidence_Baseline.md) — independent verification coverage and references to public model-specific airworthiness criteria.
 - [Advanced Air Mobility public platform baseline](../advanced-air-mobility/)
+- [Flight Test Experience & Video Portfolio](flight-test-video-portfolio/) — selected public-channel videos on fixed-wing and airship testing.
+- [Airbus Flight Test Educational Reference Library](flight-test-video-portfolio/Airbus_Flight_Test_Reference_Library.md) — 17 official Airbus episodes grouped by engineering discipline; third-party materials, linked only.
