@@ -54,7 +54,7 @@ The [six-unit eVTOL case](../eVTOL_Distributed_Propulsion_Balancing.md) includes
 
 ## Scope and confidentiality
 
-The framework adapts general record-keeping concepts from a supplied balancing worksheet: repeated runs, speed-point measurements, amplitude and phase records, correction tracking and polar plots. The original worksheet, manufacturer-specific chart, operating speeds, internal identifiers, correction details and program results are not published.
+The framework adapts general record-keeping concepts from a supplied balancing worksheet: repeated runs, speed-point measurements, amplitude and phase records, correction tracking and polar plots. The anonymized printable worksheet retains the document layout and an illustrative RPM grid; it does not prescribe authorized operating speeds or correction points. Manufacturer-specific correction markings, internal identifiers, correction details and actual program results are not published.
 
 Real testing requires applicable approved documentation, qualified personnel, configuration and safety authorization, and program-specific review. This portfolio is not an executable test card, a maintenance instruction, a basis for flight release, or evidence of certification compliance.
 
