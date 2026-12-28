@@ -6,6 +6,14 @@ A dedicated portfolio of personal experience with an ICP Savannah XL kit-built a
 
 The Savannah XL is an Italian-designed, two-seat, high-wing short takeoff and landing (STOL) aircraft with a metal airframe, strut-braced wings and a tractor propeller. ICP identifies the XL as a historical, discontinued model. Its design history and published options are documented by [ICP Aviation](https://www.icpaviazione.it/en/aircraft/the-models-of-history/savannah-xl/). The regulatory category of an individually built aircraft depends on its actual registration and jurisdiction; the project title describes the aircraft-building experience rather than asserting a specific certification status.
 
+## Project at a glance
+
+**Focus:** Personal hands-on aircraft engineering and kit assembly experience, with emphasis on metal airframe construction, structural interfaces and aircraft integration.
+
+**Evidence:** 19 personal photographs, a photo-linked build evidence register and model-specific manufacturer references. Specific build dates, controlled inspection records and flight-test outcomes are not established.
+
+**Explore:** [Build photo gallery](photos/) · [Assembly documentation](Assembly_Documentation.md) · [Evidence register](build-evidence-register.csv)
+
 ## Personal project photographs
 
 | Wing construction | Airframe integration |

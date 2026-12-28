@@ -2,6 +2,16 @@
 
 Independent educational portfolio material covering general aviation and experimental aircraft propulsion systems. Not an approved maintenance or test procedure.
 
+## Project at a glance
+
+**Focus:** Rotational vibration and balance evidence for single and distributed propulsion systems.
+
+**Professional background:** Single-engine and multi-propulsion balancing experience; the examples below are independent of any aircraft program.
+
+**Explore:** [Single-propulsion case](single-propulsion/) · [Multi-propulsion case](multi-propulsion/) · [Data sheet (PDF)](templates/Dynamic_Balancing_Data_Sheet.pdf) · [Public-data analysis](public-propeller-data/)
+
+![Synthetic vibration polar illustration](synthetic-polar.svg)
+
 ## Professional experience and portfolio options
 
 The author has performed dynamic balancing on single-engine aircraft and on the Pathfinder 1 experimental airship (author-reported professional experience). LTA Research publicly describes Pathfinder 1 as a hybrid-electric rigid airship powered by twelve electric motors; it is not an eVTOL ([LTA Research FAQ](https://www.ltaresearch.com/faq)). The independent materials below demonstrate transferable engineering documentation, not actual program procedures, results or as-built layouts.

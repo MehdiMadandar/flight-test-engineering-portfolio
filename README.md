@@ -1,49 +1,75 @@
-# Flight Test Engineering Portfolio
+# Mehdi Madandar | Flight Test Engineering Portfolio
 
-**Mehdi Madandar | Flight Test & Aircraft Systems Engineering**
+**Senior Flight Test Engineer · Aircraft Systems Engineering · Propulsion & Vibration Testing**
 
-An independent professional engineering portfolio covering flight and ground test methodology across fixed-wing aircraft, experimental airships, electric aircraft and distributed propulsion systems, with a focus on experimental, developmental, production, and certification test engineering.
+Aerospace engineering professional with over 10 years of experience spanning experimental, developmental, production and certification flight test environments. Focused on flight and ground test planning, aircraft systems integration, instrumentation, telemetry, propulsion dynamics, vibration and fatigue evaluation, safety of flight and engineering analysis.
 
-## Technical focus
+[GitHub profile](https://github.com/MehdiMadandar) · [Featured projects](#featured-engineering-projects) · [Technical capabilities](#technical-capabilities) · [Reproduce the analyses](#reproduce-the-analyses)
 
-- Flight and ground test planning, test cards, and requirements traceability
-- Aircraft systems integration and verification
-- Aircraft servicing coordination and ground test readiness
-- Flight test readiness, hazard assessment, and safety methodology
-- Instrumentation, telemetry, and data acquisition
-- Propeller vibration, dynamic stress, and fatigue evaluation
-- Electric and powered-lift platform architecture, public-data benchmarking and evidence traceability
-- Engineering data analysis, discrepancy management, and technical reporting
+## Featured engineering projects
 
-## Portfolio projects
-
-| Project | Scope | Status |
+| Project | Engineering contribution demonstrated | Portfolio evidence |
 |---|---|---|
-| [Experimental & Homebuilt Aircraft — ICP Savannah XL](experimental-homebuilt-aircraft/savannah-xl/) | Personal kit-built aircraft experience; technical reference, drawings, assembly documentation and photo evidence | Personal experience — 19 build photographs |
-| [Fixed-wing production flight testing](flight-test-principles-and-safety/Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
-| [Airship Flight-Mode Transition Verification](flight-test-principles-and-safety/Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
-| [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
-| [Propeller dynamic balancing](propeller-dynamic-balancing/) | [Single propulsion](propeller-dynamic-balancing/single-propulsion/) and [multi-propulsion (2–12 units)](propeller-dynamic-balancing/multi-propulsion/); synchronous vibration, phase and evidence tracking | Available — independent examples |
-| [Flight Test Principles & Safety](flight-test-principles-and-safety/) | Engineering methodology, hazard assessment, risk mitigation and test readiness | Available |
-| [Flight Test Experience & Video Portfolio](flight-test-principles-and-safety/flight-test-video-portfolio/) | Four selected personal-channel links and a separate 17-episode official Airbus educational reference index | Available — public video links |
-| [Flight Test Telemetry & Real-Time Data Monitoring](flight-test-telemetry/) | Data acquisition, dashboard configurations, [integrated systems replay](flight-test-telemetry/Integrated_Aircraft_Systems_Telemetry_Replay.md), synthetic datasets and crew coordination | Available |
-| [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) | Publicly documented BETA, Joby, Archer and Wisk architectures and test milestones; source and data registers | Available — public references |
-| [Public propeller data analysis](propeller-dynamic-balancing/public-propeller-data/) | Selected published wind-tunnel measurements, coefficient/efficiency calculation and rotational-order analysis | Available — external research data; independent analysis |
+| **[Propeller Dynamics & Vibration Testing](propeller-dynamic-balancing/)** | Synchronous vibration, phase, speed-point tracking, balance evidence and propulsion integration | Professional experience; independent [single](propeller-dynamic-balancing/single-propulsion/) and [multi-propulsion (2–12 units)](propeller-dynamic-balancing/multi-propulsion/) examples, [printable data sheet](propeller-dynamic-balancing/templates/Dynamic_Balancing_Data_Sheet.pdf), synthetic and public-data analysis |
+| **[Flight Test Instrumentation & Telemetry](flight-test-telemetry/)** | Channel selection, synchronized data review, data validity, event correlation and crew coordination | [Integrated systems replay](flight-test-telemetry/Integrated_Aircraft_Systems_Telemetry_Replay.md), dashboards, synthetic CSVs and reproducible Python |
+| **[Fixed-Wing Flight & Ground Testing](flight-test-principles-and-safety/Fixed_Wing_Production_Flight_Test_Plan.md)** | Production test planning, configuration control, systems verification and discrepancy management | Independent illustrative test plan and four test cards; not executed |
+| **[Experimental Airship Flight Testing](flight-test-principles-and-safety/Airship_Test_Plan_Portfolio.md)** | Flight-mode transition verification, requirements traceability, acceptance criteria, test safety and reporting | Independent fictional desktop test plan; not executed |
+| **[Experimental & Homebuilt Aircraft — ICP Savannah XL](experimental-homebuilt-aircraft/savannah-xl/)** | Airframe assembly, structural interfaces, aircraft integration and practical engineering documentation | Personal project experience, 19 original photographs, source-linked technical overview and build evidence register |
 
-## Available project: Fixed-wing production flight testing
+| Personal aircraft construction | Synthetic flight-test telemetry |
+| :---: | :---: |
+| [<img src="experimental-homebuilt-aircraft/savannah-xl/photos/01-wing-ribs-skin-fitup.webp" alt="Personal Savannah XL wing assembly photograph" width="420">](experimental-homebuilt-aircraft/savannah-xl/) | [<img src="flight-test-telemetry/dashboard-previews/integrated-systems-replay.svg" alt="Four-panel synthetic telemetry replay preview" width="420">](flight-test-telemetry/Integrated_Aircraft_Systems_Telemetry_Replay.md) |
+| ICP Savannah XL — actual personal build photograph | Integrated propulsion, electrical and thermal replay — illustrative data |
 
-[Read the fixed-wing test plan](flight-test-principles-and-safety/Fixed_Wing_Production_Flight_Test_Plan.md). This independent fictional desktop case study covers configuration traceability, systems verification, readiness, data quality and discrepancy management.
+## Aircraft program experience
 
-## Available project: Airship flight-mode transition verification
+Selected professional and personal experience, separate from the independent examples published in this repository.
 
-[Read the complete test plan](flight-test-principles-and-safety/Airship_Test_Plan_Portfolio.md).
+| Aircraft / program | Experience area |
+|---|---|
+| Airbus A220 (100/300), ACJ220 | Aircraft systems, production ground and flight test support |
+| Bombardier Challenger 3500 / 650 | Aircraft systems engineering, configuration and flight-test readiness |
+| CRJ700 / 900 and Dash 8 | Regional aircraft engineering and test experience |
+| Boeing 737 / A321 | Aircraft modifications and systems integration |
+| Pathfinder 1 experimental airship | Flight test engineering, distributed electric propulsion and dynamic balancing |
+| General aviation aircraft | Propeller vibration, dynamic balancing, engine–propeller compatibility and test instrumentation |
+| ICP Savannah XL | Personal experimental/homebuilt aircraft engineering and assembly experience |
 
-The plan covers valid mode engagement, rejected requests, simulated sensor-invalidity response, and return to the initial mode. It demonstrates requirements traceability, measurable acceptance criteria, configuration control, data integrity, discrepancy management, and simulation safety considerations.
+## Technical capabilities
 
-## Scope and professional integrity
+| Discipline | Focus |
+|---|---|
+| Flight & ground test | Test plans, test cards, requirements traceability, readiness and discrepancy management |
+| Flight test safety | Test readiness reviews, safety of flight, hazard assessment, risk mitigation and crew coordination |
+| Aircraft systems | Electrical, mechanical, hydraulic, flight controls, avionics and systems integration |
+| Propulsion & structures | Propeller vibration, rotational orders, dynamic stress, strain gauges and fatigue evaluation |
+| Instrumentation & data | Sensor selection, data acquisition, telemetry, time correlation, data quality and post-test analysis |
+| Engineering documentation | Technical reports, evidence registers, configuration management and source traceability |
 
-The original technical examples are independently prepared educational materials. The video portfolio separately identifies personal-channel links and third-party official Airbus educational references; these are neither executed test-plan evidence nor claims of authorship of manufacturer content. The existing airship example is a fictional desktop simulation, with no aircraft or physical actuator operation. Its illustrative requirements and limits are not aircraft operating limits. It has not been executed, and no test results, certification findings, or real-world achievements are claimed.
+Engineering tools and methods: Python, MATLAB, Excel, DAQ/telemetry, strain-gauge and vibration instrumentation, SAP, Teamcenter and engineering configuration management.
 
-The author's professional background includes propeller dynamic balancing on single-engine aircraft and on the multi-propulsion Pathfinder 1 airship (author-reported experience). The balancing worksheets are independent, generic examples; they contain no program measurements or claims of a particular balance outcome.
+## Additional technical work
 
-The AAM section uses public design information, documented third-party test evidence and a selected public laboratory dataset, explicitly separate from original synthetic examples. These are third-party observations, not tests conducted by the portfolio owner. No confidential employer records are included. Materials are not approved flight procedures or substitutes for authorized engineering and safety reviews. No employer endorsement is implied.
+- [Flight Test Principles & Safety](flight-test-principles-and-safety/) — flight-test methodology, risk management, readiness and public certification references.
+- [Aircraft Servicing and Ground Test Readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) — illustrative servicing evidence, GSE and configuration control.
+- [Flight Test Experience & Video Portfolio](flight-test-principles-and-safety/flight-test-video-portfolio/) — selected personal-channel links and separate official Airbus educational references.
+- [Advanced Air Mobility & Electric Flight Test Engineering](advanced-air-mobility/) — public BETA, Joby, Archer and Wisk platform descriptions, published test evidence and source registers.
+- [Public Propeller Performance & Order Analysis](propeller-dynamic-balancing/public-propeller-data/) — analysis of a selected published UIUC wind-tunnel dataset; not full-scale aircraft test data.
+
+## Reproduce the analyses
+
+From a local checkout, use Python 3; both examples use only the standard library.
+
+```sh
+python flight-test-telemetry/synthetic-data/analyze_replay.py
+python propeller-dynamic-balancing/public-propeller-data/analyze.py
+python -m unittest discover -s tests -v
+```
+
+The replay checks chronology, missing-data flags and descriptive metrics. The propeller example calculates coefficient ratios and rotational frequency from selected public observations. The [validation tests](tests/test_portfolio_examples.py) check reproducibility and data handling; they do not validate an aircraft or operational procedure.
+
+## Evidence and professional integrity
+
+This independent portfolio distinguishes personal experience and photographs, synthetic or illustrative engineering examples, and explicitly attributed public research and third-party references. Example test plans have not been executed; synthetic values and public-source observations are not personal aircraft test results or approved limits. No confidential employer records or endorsement are represented. The materials are not approved flight, maintenance or assembly procedures and cannot replace authorized engineering and safety reviews.
+
+For new case studies, see the [engineering case study format](docs/engineering-case-study-format.md).

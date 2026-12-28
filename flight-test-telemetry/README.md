@@ -4,6 +4,14 @@ Independent educational demonstration of telemetry visualization for aircraft gr
 
 ![Synthetic motor speed preview](dashboard-previews/motor-speed.svg)
 
+## Project at a glance
+
+**Focus:** Synchronized telemetry, measurement validity and engineering post-test analysis.
+
+**Evidence:** A synthetic integrated replay with 61 samples, an event register, static dashboard preview, configuration examples and a Python quality check.
+
+**Explore:** [Integrated replay](Integrated_Aircraft_Systems_Telemetry_Replay.md) · [Replay dataset](synthetic-data/integrated-systems-replay.csv) · [Analysis code](synthetic-data/analyze_replay.py)
+
 ## Configuration examples
 
 - [Electric propulsion](dashboard-configurations/motor-monitoring.example.json)

@@ -5,6 +5,14 @@
 
 This section connects public aircraft configurations and published testing milestones to independent flight-test engineering methods. It covers electric vertical takeoff and landing (eVTOL) and conventional electric aircraft (eCTOL). It does not imply employment with, access to private information from, or participation in tests by the manufacturers below.
 
+## Project at a glance
+
+**Focus:** Publicly documented electric and powered-lift architectures, verification coverage and evidence classification.
+
+**Evidence:** Source-linked platform comparison, public milestones and data registers; independent engineering interpretation, not personal OEM test activity.
+
+**Explore:** [Source register](Sources.md) · [Platform dataset](data/platforms.csv) · [Published evidence](data/published_evidence.csv)
+
 ## Public platform comparison
 
 | Aircraft | Published propulsion configuration | Intended accommodation | Engineering focus (independent interpretation) |

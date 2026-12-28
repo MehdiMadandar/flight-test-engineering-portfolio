@@ -1,3 +1,14 @@
+## Engineering case studies
+
+| Case | Engineering focus | Evidence |
+|---|---|---|
+| [Fixed-wing production testing](Fixed_Wing_Production_Flight_Test_Plan.md) | Aircraft systems verification, test readiness and discrepancy management | Illustrative plan and test cards; not executed |
+| [Airship flight-mode transition](Airship_Test_Plan_Portfolio.md) | Requirements, mode transitions, acceptance criteria and risk review | Fictional desktop verification plan; not executed |
+| [Servicing and ground readiness](Aircraft_Servicing_and_Ground_Test_Readiness.md) | Configuration, servicing and readiness records | Illustrative engineering example |
+| [Flight test safety](Flight_Test_Safety.md) | Hazard assessment and risk management | Independent methodology reference |
+
+## Technical references
+
 # Flight Test Principles & Safety
 
 Integrated portfolio section covering flight and ground test methodology, safety management, certification reference studies and illustrative test planning. These educational materials are not approved operational procedures.
