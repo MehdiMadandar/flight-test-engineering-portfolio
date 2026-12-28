@@ -19,6 +19,7 @@ An independent professional engineering portfolio covering flight and ground tes
 
 | Project | Scope | Status |
 |---|---|---|
+| [Experimental & Homebuilt Aircraft — ICP Savannah XL](experimental-homebuilt-aircraft/savannah-xl/) | Personal kit-built aircraft experience; technical reference, drawings, assembly documentation and photo evidence | Personal experience — documentation in progress |
 | [Fixed-wing production flight testing](flight-test-principles-and-safety/Fixed_Wing_Production_Flight_Test_Plan.md) | Production test planning, systems verification, four illustrative test cards and evidence management | Available — illustrative, not executed |
 | [Airship Flight-Mode Transition Verification](flight-test-principles-and-safety/Airship_Test_Plan_Portfolio.md) | Test planning, requirements, four test cards, acceptance criteria, and reporting framework | Available — illustrative, not executed |
 | [Aircraft servicing and ground test readiness](flight-test-principles-and-safety/Aircraft_Servicing_and_Ground_Test_Readiness.md) | Servicing evidence, systems readiness, GSE and configuration control | Available — illustrative, not executed |
