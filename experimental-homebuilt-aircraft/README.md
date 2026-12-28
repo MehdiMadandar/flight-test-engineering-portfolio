@@ -8,6 +8,6 @@ Personal experience portfolio covering experimental and kit-built fixed-wing air
 | --- | --- |
 | [ICP Savannah XL](savannah-xl/) | STOL kit aircraft; technical reference, architecture, drawing index, assembly documentation and personal photo gallery |
 
-The author's Savannah XL experience is self-reported. Public model data are kept distinct from personal build records. Aircraft-specific activities, configuration, dates and outcomes will be added only when confirmed.
+The author's Savannah XL experience is self-reported. Public model data are kept distinct from the owner's 19 supplied build photographs. Aircraft-specific activities, configuration, dates and outcomes will be added only when confirmed.
 
 [Back to portfolio](../README.md)

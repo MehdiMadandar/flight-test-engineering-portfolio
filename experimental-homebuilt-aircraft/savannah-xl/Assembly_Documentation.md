@@ -26,6 +26,6 @@ A complete, current, publicly licensed Savannah XL assembly manual has not been 
 
 ## Evidence tracking
 
-[Build evidence register (CSV)](build-evidence-register.csv) is a blank portfolio record, not an approval checklist. It allows each confirmed item to be associated with the relevant assembly, actual dates, description of the author's role, controlled document revision, photo reference and notes. No work has been entered without evidence.
+[Build evidence register (CSV)](build-evidence-register.csv) is a photo-linked portfolio record, not an approval checklist. It contains 19 entries describing owner-supplied photographs by assembly and system, with filenames and notes. Exact activity dates, individual task attribution and controlled document references remain open pending corroborating build records.
 
-[Personal photo gallery](photos/) | [Technical references](drawings/) | [Back to overview](README.md)
+[Personal photo gallery — 19 photographs](photos/) | [Technical references](drawings/) | [Back to overview](README.md)
