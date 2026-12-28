@@ -11,7 +11,7 @@ The author has performed dynamic balancing on single-engine aircraft and on the 
 | **1 — [Single-propulsion dynamic balancing](single-propulsion/)** | One engine/motor–propeller assembly | Configuration record, run history, RPM/IPS/phase, correction traceability and verification |
 | **2 — [Multi-propulsion dynamic balancing (2–12 units)](multi-propulsion/)** | Multiple propulsors, including a twelve-unit airship-scale example | Independent assembly register, repeated measurements, speed-point tracking, cross-coupling considerations and system-level evidence review |
 
-Both options use a [generic evidence templates](templates/) derived from common documentation concepts: configuration identification, time, repeated runs, multiple speed points, vibration amplitude and phase, correction references, documented total mass and distribution references, and notes. The worksheet does not reproduce the underlying program documents or their operating points.
+Both options use [generic evidence templates](templates/) derived from common documentation concepts: configuration identification, time, repeated runs, multiple speed points, vibration amplitude and phase, correction references, documented total mass and distribution references, and notes. The worksheet does not reproduce the underlying program documents or their operating points. A [printable dynamic balancing data sheet (PDF)](templates/Dynamic_Balancing_Data_Sheet.pdf) complements the editable CSV records.
 
 ## Engineering objectives
 
